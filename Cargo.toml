@@ -6,6 +6,11 @@ license = "MIT OR Apache-2.0"
 repository = "https://github.com/SuperInstance/number-theory"
 description = "Number theory in Rust — primes, modular arithmetic, Diophantine equations, quadratic residues, continued fractions"
 
+homepage = "https://github.com/SuperInstance/number-theory"
+documentation = "https://docs.rs/numtheory"
+readme = "README.md"
+keywords = ["number", "theory", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
 serde = { version = "1", features = ["derive"] }
 nalgebra = "0.33"
